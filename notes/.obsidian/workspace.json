@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FREERTOS内核机制.md",
+                "file": "通信协议知识.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "FREERTOS内核机制"
+              "title": "通信协议知识"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "6a5dbf0f0da22536",
@@ -190,8 +191,13 @@
   },
   "active": "90985a46fef7fa20",
   "lastOpenFiles": [
-    "C语言基础.md",
+    "Pasted image 20261129012020.png",
+    "Pasted image 20261129003333.png",
+    "Pasted image 20261128192400.png",
+    "Pasted image 20261127173337.png",
     "FREERTOS内核机制.md",
-    "通信协议知识.md"
+    "C语言基础.md",
+    "通信协议知识.md",
+    "Hardfault异常.md"
   ]
 }
