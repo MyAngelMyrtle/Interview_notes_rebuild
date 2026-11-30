@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "6a5dbf0f0da22536",
@@ -189,7 +188,7 @@
       "bases:新建数据库": false
     }
   },
-  "active": "90985a46fef7fa20",
+  "active": "c3b9fd3a43429641",
   "lastOpenFiles": [
     "Pasted image 20261129012020.png",
     "Pasted image 20261129003333.png",
