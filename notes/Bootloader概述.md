@@ -54,7 +54,7 @@ isb
 bx  r1
 ```
 
-切到 `Reset_Handler` 后，APP 才按其启动代码完成 `.data` 搬运、`.bss` 清零、时钟等初始化。若 APP 的 `SystemInit()` 也设置向量表，要和链接布局保持一致。相关笔记见 [[FREERTOS内核机制]]、[[MCU内存分布与启动]]、[[Hardfault异常]]。
+切到 `Reset_Handler` 后，APP 才按其启动代码完成 `.data` 搬运、`.bss` 清零、时钟等初始化。若 APP 的 `SystemInit()` 也设置向量表，要和链接布局保持一致。相关笔记见 [[FREERTOS内核机制]]、[[MCU内存分布与启动]]、[[Hardfault异常+中断与中断屏蔽]]。
 
 ## 3. Flash 分区与方案选型
 
